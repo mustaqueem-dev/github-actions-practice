@@ -9,7 +9,7 @@ jobs:
       - name: Clone the Code
         run: |
           echo "Cloning... the Code"
-          sleep 5
+          sleep 2
           echo "Cloning Done"
   build:
     needs: [code]
@@ -18,7 +18,7 @@ jobs:
       - name: Build the Code
         run: |
           echo "Building the Code"
-          sleep 5
+          sleep 2
           echo "Building Done"
   
   test:
@@ -28,7 +28,7 @@ jobs:
       - name: Test the Code
         run: |
           echo "Testing the Code"
-          sleep 5
+          sleep 2
           echo "Testing Done"
   
   deploy:
@@ -38,5 +38,5 @@ jobs:
       - name: Deploy the Code
         run: |
           echo "Deploying... the Code"
-          sleep 5
+          sleep 2
           echo "Deploying Done"
