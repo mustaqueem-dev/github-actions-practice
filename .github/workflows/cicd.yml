@@ -7,24 +7,36 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Clone the Code
-        run: echo "Cloning... the Code" && echo "Cloning Done"
+        run: |
+          echo "Cloning... the Code"
+          sleep 10
+          echo "Cloning Done"
   build:
     needs: [code]
     runs-on: ubuntu-latest
     steps:
       - name: Build the Code
-        run: echo "Building... the Code" && echo "Building Done"
+        run: |
+          echo "Building the Code"
+          sleep 10
+          echo "Building Done"
   
   test:
     needs: [build]
     runs-on: ubuntu-latest
     steps:
       - name: Test the Code
-        run: echo "Testing... the Code" && echo "Testing Done"
+        run: |
+          echo "Testing the Code"
+          sleep 10
+          echo "Testing Done"
   
   deploy:
     needs: [test]
     runs-on: ubuntu-latest
     steps:
       - name: Deploy the Code
-        run: echo "Deploying... the code" && echo "Deployment Done"
+        run: |
+          echo "Deploying... the Code"
+          sleep 10
+          echo "Deploying Done"
