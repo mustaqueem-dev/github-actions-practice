@@ -1,0 +1,24 @@
+# Wahat is the goal of your workflow
+# Goal: Whatever someone changes the python code , 
+# The linter will check if the syntax , format , indenetation is correct or not
+
+name: Auto Linter
+
+on:
+  push:
+      paths: "*.py"
+
+jobs:
+  Code:
+    runs-on: ubuntu-latest
+    # this step will automatically clone the code of the current branch into the runner
+    steps:
+      - name: Checkout/Clone the code
+        uses: actions/checkout@v7
+      - name: Install Linter
+        run: |
+          pip install ruff
+      - name: Check Lingitng
+        run: |
+          ruff check .
+          
